@@ -1,4 +1,7 @@
-# Scaling Smarter – Case Study
+# Scaling Smarter With Marketing Mix Modelling and Incrementality Testing – Case Study
+
+How do you help a GenAI SaaS scale-up **break the “Activation doom loop”** and optimise its marketing spend to scale sustainably? 
+In this case study, [Diego Usai](https://www.linkedin.com/in/diego-usai-marketing-analytics/) shows how a combination of [marketing mix modelling](https://dmlanalytics.io/services/marketing-mix-modelling) and [incrementality testing](https://dmlanalytics.io/services/incrementality-testing) supports the transition to a **multichannel “Brand + Performance” strategy** that balances short-term goals with long-term growth.
 
 Slides from my talk "[Scaling Smarter With Marketing Mix Modelling & Incrementality Testing]".
 
