@@ -9,7 +9,9 @@ Slides from my talk "[Scaling Smarter With Marketing Mix Modelling & Incremental
 - 📄 **Get the Slides:** [Slides link](https://github.com/DiegoUsaiUK/Scaling_Smarter_Case_Study/blob/main/Scale_Smarter_With_Marketing_Mix_Modelling_and_Incrementality_Testing_DML_Analytics.pdf)
 - 🌐 **Read the Case Study:** [Scaling Smarter](https://dmlanalytics.io/casestudies/rebalancing-media-investment-ai-saas-scale-up)
 
-Contact
+<br>
+
+## Contact
 
 Ready to scale your marketing measurement? [Book a 30-minute call](https://dmlanalytics.io/contact).
 
