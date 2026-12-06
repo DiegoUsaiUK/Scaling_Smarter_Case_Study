@@ -17,9 +17,8 @@ Ready to scale your marketing measurement? [Book a 30-minute call](https://dmlan
 
 If you’re not ready to talk just yet, feel free to explore my services or dive into my case studies.
 
-- 🎥 **Explore Services:** [All Services link](https://dmlanalytics.io/services/services-listing) 
-- 📄 **View Case Studies:** [Case Studies link](https://dmlanalytics.io/casestudies/case-studies-listing)
-
+- 🧭 **Explore Services:** [All Services link](https://dmlanalytics.io/services/services-listing) 
+- 📚 **View Case Studies:** [Case Studies link](https://dmlanalytics.io/casestudies/case-studies-listing)
 
 
 © Diego Usai, [DML Analytics](https://dmlanalytics.io)
